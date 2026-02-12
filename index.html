@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You ❤️</title>
+<style>
+body {
+text-align:center;
+background:pink;
+padding-top:100px;
+font-family:Arial;
+}
+button {
+padding:10px 20px;
+font-size:18px;
+margin:10px;
+border:none;
+border-radius:10px;
+}
+#noBtn {
+position:absolute;
+}
+</style>
+</head>
+<body>
+
+<h1>Will You Be My Valentine? ❤️</h1>
+
+<button onclick="yes()">Yes 💖</button>
+<button id="noBtn" onmouseover="move()">No 😭</button>
+
+<script>
+function yes() {
+document.body.innerHTML = "<h1>Yayyy 💕</h1>";
+}
+function move() {
+var btn = document.getElementById("noBtn");
+btn.style.top = Math.random()*400+"px";
+btn.style.left = Math.random()*400+"px";
+}
+</script>
+
+</body>
+</html>
